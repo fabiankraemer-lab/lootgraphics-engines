@@ -1,0 +1,37 @@
+{
+  "issued": "2026-12-26",
+  "serial": 1,
+  "engines": [
+    {
+      "engine": "godot",
+      "versions": [
+        {"id": "4.8", "name": "Godot 4.8", "rules": {"max_edge": 16384, "formats": ["png", "exr", "hdr"], "material": "orm3d-3"}},
+        {"id": "4.7", "name": "Godot 4.7", "rules": {"max_edge": 16384, "formats": ["png", "exr", "hdr"], "material": "orm3d-3"}},
+        {"id": "4.6", "name": "Godot 4.6", "rules": {"max_edge": 16384, "formats": ["png", "exr", "hdr"], "material": "orm3d-3"}},
+        {"id": "4.5", "name": "Godot 4.5", "rules": {"max_edge": 16384, "formats": ["png", "exr", "hdr"], "material": "orm3d-3"}},
+        {"id": "4.4", "name": "Godot 4.4", "rules": {"max_edge": 16384, "formats": ["png", "exr", "hdr"], "material": "orm3d-3"}}
+      ]
+    },
+    {
+      "engine": "unity",
+      "versions": [
+        {"id": "6000.6", "name": "Unity 6.6", "rules": {"max_edge": 16384, "formats": ["png", "exr", "hdr"], "material": "lit-1"}},
+        {"id": "6000.5", "name": "Unity 6.5", "rules": {"max_edge": 16384, "formats": ["png", "exr", "hdr"], "material": "lit-1"}},
+        {"id": "6000.4", "name": "Unity 6.4", "rules": {"max_edge": 16384, "formats": ["png", "exr", "hdr"], "material": "lit-1"}},
+        {"id": "6000.3", "name": "Unity 6.3", "rules": {"max_edge": 16384, "formats": ["png", "exr", "hdr"], "material": "lit-1"}},
+        {"id": "6000.0", "name": "Unity 6.0", "rules": {"max_edge": 16384, "formats": ["png", "exr", "hdr"], "material": "lit-1"}}
+      ]
+    },
+    {
+      "engine": "unreal",
+      "versions": [
+        {"id": "5.9", "name": "Unreal Engine 5.9", "rules": {"max_edge": 8192, "formats": ["png", "exr", "hdr"], "material": "orm-1"}},
+        {"id": "5.8", "name": "Unreal Engine 5.8", "rules": {"max_edge": 8192, "formats": ["png", "exr", "hdr"], "material": "orm-1"}},
+        {"id": "5.7", "name": "Unreal Engine 5.7", "rules": {"max_edge": 8192, "formats": ["png", "exr", "hdr"], "material": "orm-1"}},
+        {"id": "5.6", "name": "Unreal Engine 5.6", "rules": {"max_edge": 8192, "formats": ["png", "exr", "hdr"], "material": "orm-1"}},
+        {"id": "5.5", "name": "Unreal Engine 5.5", "rules": {"max_edge": 8192, "formats": ["png", "exr", "hdr"], "material": "orm-1"}},
+        {"id": "5.4", "name": "Unreal Engine 5.4", "rules": {"max_edge": 8192, "formats": ["png", "exr", "hdr"], "material": "orm-1"}}
+      ]
+    }
+  ]
+}
